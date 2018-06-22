@@ -1,1 +1,19 @@
 _TODO: fill in with your paper_
+
+Perhaps the following scenario happens: my physics teacher wants to demonstrate an example circuit diagram for the whole class while he would like to draw schematic and standard circuit diagrams with his computer. Unfortunately, he is poor at using computer softwares and has little programming experiences. What should he do to address this problem? He might start thinking about domain specific languages(DSL).
+
+To solve the physics teacher problem, one has to first figure out what are DSLs. Frankly, there are not any firm definition or boundaries for domain specific languages, but one can still identify some key elements to its definition. Computer scientist gave a he considered “valuable” definition in his book _Domain Specific Languages_, “[It is] a computer programming language of limited expressiveness focused on a particular domain”(33). From this definition, three important elements can be extracted: computer programming language, limited expressiveness and domain focus. Computer programming language means that the language itself should be both readable to human and executable to machine. Instead of building a complete software system like general purposes languages, a domain specific language should support limited features in syntactic design while express its usage clearly, leading to the definition of limited expressiveness. Lastly, a domain specific language should have a small domain focus, which makes it easier to maintain and readable and accessible to domain experts. Some good DSLs examples may be mySQL(a DSL that make queries to databases), TypeScript(a typed superset of JavaScript that compiles to plain JavaScript),  Julia(a DSL that performs numerical computing), or XML(a markup language used for encoding documents). 
+
+The concept of domain specific languages origins from its confusion with general purposes languages(GPL). As opposed with domain specific languages, general purpose languages are computer programming languages that have various capabilities, multiple features, and far more complex than domain specific languages. They are ubiquitous in developing softwares and you might heard some of their names such as Java, C, Scala, etc. Furthermore, general purpose languages does not embrace limited expressiveness or domain focus. They contains various features like looping, inheritance, arrays, function calls, dictionaries, maps and so on. Instead of focusing on a small domain, general purpose languages are usable in almost every domains. In fact, a type of DSL, internal DSL, achieve its purpose by running a valid program inside the general purpose language.
+
+How to implement a DSL? The first phase of making a DSL is to design a prototype, by coming out count and verbs that might be used in this domain. Before really start to write codes, the language implementor has to first consult domain experts: whether the designed language is precise yet readable to domain experts? Will domain experts be confused with some programming features?  Can the language express all the needs of domain experts? Then improve the prototype with the comments of domain experts. The next phase is to make a library or find an existing library of this domain and add fluency to it. In the case of the physics teacher, the language implementor have to find an existing library for drawing schematic circuit diagrams and find what is annoying about using the language. One common way to add fluency include method chaining, which is achieved by making each method return an object. Once fluency is added to the library, the language implementor will use various techniques to turn it into an internal DSL. When the host favor is removed, the language implementor can further translate it from an internal DSL to an external DSL.
+
+
+
+
+
+
+
+
+
+
