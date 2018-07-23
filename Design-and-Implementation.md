@@ -1,3 +1,4 @@
+[example]:https://github.com/Sir-Teo/project/tree/master/example%20computation
 # Language design and implementation overview
 
 ## Language design
@@ -16,5 +17,6 @@ The grammar of this program is rather simple:
 
 
 ## Example computations
+[click this link][example]
 
 ## Language implementation
