@@ -35,7 +35,7 @@ Besides, I am facing some other difficulty in implementing the "back". Since the
 **What questions do you have for your critique partner? What feedback can they
 give you that would help you the most?**
 
-
+How would you describe circuits with logic gates?
 
 **How much time did you spend on the project this week?**
 
